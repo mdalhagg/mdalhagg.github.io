@@ -18,13 +18,13 @@ I also focus on building mobile and web applications, backend services, and digi
 
 * 03/2025 - Present: Sana'a, Yemen - Full Stack Engineer, Tharawat for financial services and financial investment (Full-time, On-site)
 * 2024 - present: Sana'a, Yemen - DivOps
-* 07/2024: Laravel Developer, YSYS (Part-time)
-* 2023 - 01/2026: Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer
 * 11/2022 - present: Sana'a, Yemen - Strip Cashier
-* 06/2020 - 01/2026: Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)
 * 2021 - present: Sana'a, Yemen - ReactJS Front-end
 * 2020 - present: Web Developer, Back-end & Front-end Developer
 * 2019 - present: Sana'a, Yemen - PHP Web Developer
+* 2023 - 01/2026: Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer
+* 06/2020 - 01/2026: Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)
+* 07/2024: Laravel Developer, YSYS (Part-time)
 * 2019: Sana'a, Yemen - Laravel Developer, Back-end Developer
 
 ## Projects
@@ -33,10 +33,10 @@ I also focus on building mobile and web applications, backend services, and digi
 * 27/02/2025 - Present: Easy Wallet – Customer Application - Flutter digital wallet application ([Google Play](https://play.google.com/store/apps/details?id=com.easy_aio.client&pcampaignid=web_share))
 * 27/02/2025 - Present: Easy Wallet Merchant - Flutter merchant digital payment application ([Google Play](https://play.google.com/store/apps/details?id=com.easy_aio.merchant&pcampaignid=web_share))
 * Easy Agent Administration Platform (Confidential) - Web-based administration platform for agent operations, dashboards, API integrations, and authentication workflows
+* 11/2024 - 12/2024: INTERNATIONAL FEDERATION OF YEMENI MIGRANTS - WEBSITE
 * 04/2024 - 10/2024: Tobabak Delivery App - Delivery Flutter App
 * 01/2023 - 08/2023: Karend Mobile Application - Karend Mobile Delivery Application
 * 01/2023 - 08/2023: Karend Dashboard - Karend Dashboard Management System
-* 11/2024 - 12/2024: INTERNATIONAL FEDERATION OF YEMENI MIGRANTS - WEBSITE
 * 2021 - 2022: Giftak Dashboard - Laravel Dashboard System Management
 * 2021: Dropoff Dashboard - Dashboard for management delivery-Parson Dropoff Mobile Delivery Application
 * 2021: mdalhagg.github.io - portfolio
@@ -83,12 +83,12 @@ Available remotely or on-site (Sana'a, Yemen):
 
 ## Education
 
-* 2019 - 2019: Bachelor's Degree - Online Laravel Course
 * 2023: shiraton, Yemen - Master's Degree - Flutter ONLINE COURSE
 * 2021: ONLINE COURSE REACTJS - ONLINE COURSE REACTJS
+* 2019 - 2019: Bachelor's Degree - Online Laravel Course
 * 2015 - 2019: Sana'a, Yemen - DIPLOMA DEGREE CERTIFICATE - Sana'a community College — Information Technology (Grade: 87%)
-* 2010 - 2014: Sana'a, Yemen - HIGHER SECONDARY CERTIFICATE - Omer Almghtar. school
 * 2018 - 2018: Sana'a, Yemen - ASFR COURSE FOR ORGANIZATION - ASFR Course For Organization
+* 2010 - 2014: Sana'a, Yemen - HIGHER SECONDARY CERTIFICATE - Omer Almghtar. school
 
 ## Languages
 

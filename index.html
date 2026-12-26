@@ -40,13 +40,77 @@
   <link rel="apple-touch-icon-precomposed" href="assets/images/ico/apple-touch-icon-57-precomposed.png">
 
   <style>
-    .intro-focus {
+    .intro p.intro-focus {
       color: #68c3a3;
       font-size: 16px;
+      line-height: 24px;
       font-weight: 500;
       letter-spacing: 0.5px;
-      margin: -10px auto 18px;
+      margin: -6px auto 22px;
       text-transform: uppercase;
+    }
+    @media (max-width: 767px) {
+      #home.tt-fullHeight {
+        height: auto !important;
+        min-height: 100vh;
+        padding: 64px 0 48px;
+        display: flex;
+        align-items: center;
+      }
+      #home .intro {
+        position: relative;
+        top: auto;
+        left: auto;
+        -webkit-transform: none;
+        transform: none;
+        padding: 0 18px;
+      }
+      #home .intro h1 {
+        font-size: 36px;
+        line-height: 44px;
+      }
+      #home .intro p {
+        font-size: 15px;
+        line-height: 25px;
+        margin-bottom: 24px;
+      }
+      #home .intro p.intro-focus {
+        font-size: 13px;
+        line-height: 20px;
+        margin: 0 auto 18px;
+      }
+    }
+    .short-info ul.list-check {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+      row-gap: 6px;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    .short-info ul.list-check li {
+      width: auto;
+      float: none;
+      padding-left: 24px;
+      font-size: 16px;
+      line-height: 26px;
+      overflow-wrap: anywhere;
+    }
+    .short-info ul.list-check li::before {
+      position: absolute;
+      left: 0;
+      top: 0;
+      margin-right: 0;
+    }
+    @media (max-width: 767px) {
+      .short-info ul.list-check {
+        grid-template-columns: 1fr;
+      }
+    }
+    .more-skill {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
     }
     .additional-skills {
       margin-top: 40px;
@@ -76,6 +140,16 @@
       background-color: #252b33;
       border: 1px solid rgba(104, 195, 163, 0.45);
       border-radius: 3px;
+    }
+    #grid .portfolio-item {
+      min-height: 0;
+    }
+    #grid .portfolio > img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
     }
     .portfolio-visual-card {
       height: 215px;
@@ -134,13 +208,15 @@
       width: 45px;
       margin-left: -22px;
     }
-    .portfolio-info.info-compact h3 {
-      font-size: 12px;
-      line-height: 45px;
-      padding: 0 6px;
+    #grid .portfolio-info h3 {
+      padding: 0 8px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+    }
+    .portfolio-info.info-compact h3 {
+      font-size: 12px;
+      line-height: 45px;
     }
     .featured-projects-details {
       margin-top: 40px;
@@ -159,13 +235,25 @@
       font-size: 14px;
       margin-bottom: 28px;
     }
+    .featured-projects-details .row {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .featured-projects-details .row > [class*="col-"] {
+      display: flex;
+    }
     .project-detail-card {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
       background: #fff;
       border: 1px solid #e8e8e8;
       border-top: 3px solid #68c3a3;
       padding: 20px;
       margin-bottom: 20px;
-      min-height: 235px;
+    }
+    .project-detail-card .project-detail-links {
+      margin-top: auto;
     }
     .project-detail-card h4 {
       font-size: 16px;
@@ -200,12 +288,28 @@
     .project-detail-links a:hover {
       color: #2c3e50;
     }
-    .timeline-meta {
+    .timeline-heading span.timeline-meta {
       display: block;
       font-size: 12px;
+      line-height: 18px;
       color: #68c3a3;
       font-weight: 500;
-      margin-top: 4px;
+      margin: -14px 0 14px;
+    }
+    @media (min-width: 992px) {
+      .timeline > li .timeline-panel {
+        width: 42%;
+      }
+      .timeline > li .posted-date {
+        width: 140px;
+        margin-left: -70px;
+        padding: 2px 4px;
+      }
+      .timeline > li .posted-date .month {
+        font-size: 14px;
+        line-height: 20px;
+        white-space: nowrap;
+      }
     }
   </style>
 
@@ -306,13 +410,13 @@
               <ul class="list-check">
                 <li>03/2025 – Present - Sana'a, Yemen - Full Stack Engineer, Tharawat for financial services and financial investment (Full-time, On-site)</li>
                 <li>2024 – Present - Sana'a, Yemen - DivOps</li>
-                <li>07/2024 - Laravel Developer, YSYS (Part-time)</li>
-                <li>2023 – 01/2026 - Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer</li>
                 <li>11/2022 – Present - Sana'a, Yemen - Strip Cashier</li>
-                <li>06/2020 – 01/2026 - Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)</li>
                 <li>2021 – Present - Sana'a, Yemen - ReactJS Front-end</li>
                 <li>2020 – Present - Web Developer, Back-end &amp; Front-end Developer</li>
                 <li>2019 – Present - Sana'a, Yemen - PHP Web Developer</li>
+                <li>2023 – 01/2026 - Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer</li>
+                <li>06/2020 – 01/2026 - Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)</li>
+                <li>07/2024 - Laravel Developer, YSYS (Part-time)</li>
                 <li>2019 - Sana'a, Yemen - Laravel Developer, Back-end Developer</li>
               </ul>
               <h3>Projects</h3>
@@ -321,9 +425,9 @@
                 <li>27/02/2025 – Present - <a href="https://play.google.com/store/apps/details?id=com.easy_aio.client&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Easy Wallet – Customer Application</a></li>
                 <li>27/02/2025 – Present - <a href="https://play.google.com/store/apps/details?id=com.easy_aio.merchant&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Easy Wallet Merchant</a></li>
                 <li>Easy Agent Administration Platform (Confidential)</li>
-                <li>04/2024 – 10/2024 - Tobabak Delivery App</li>
-                <li>01/2023 – 08/2023 - Karend Mobile Application</li>
                 <li>11/2024 – 12/2024 - International Federation of Yemeni Migrants Website</li>
+                <li>04/2024 – 10/2024 - Tobabak Delivery App</li>
+                <li>01/2023 – 08/2023 - Karend Mobile Application &amp; Dashboard</li>
                 <li>2021 – 2022 - Giftak Dashboard</li>
                 <li>2021 - Dropoff Dashboard</li>
                 <li>2021 - mdalhagg.github.io Portfolio</li>
@@ -425,25 +529,6 @@
                         <ul class="timeline">
                             <li>
                                 <div class="posted-date">
-                                    <span class="month">2019</span>
-                                </div><!-- /posted-date -->
-
-                                <div class="timeline-panel wow fadeInUp">
-                                    <div class="timeline-content">
-                                        <div class="timeline-heading">
-                                            <h3>Bachelor's Degree</h3>
-                                            <span>Online Laravel Course</span>
-                                        </div><!-- /timeline-heading -->
-
-                                        <div class="timeline-body">
-                                            <p>I completed an online course on Laravel full-stack development, where I learned how to use Laravel and Vue.js to create dynamic and scalable web applications. I acquired practical skills in various Laravel topics, such as routing, middleware, Eloquent ORM, database relations, authentication, authorization, and testing. I also learned how to use Vue.js and Inertia.js to build single page applications (SPAs) that communicate with Laravel APIs. I also explored how to use Tailwind CSS, a utility-first CSS framework, to style and customize my web pages. I applied my knowledge to several projects, such as a blog, a social network, a chat app, and a dashboard. Through this course, I improved my proficiency in full-stack web development and Laravel best practices.</p>
-                                        </div><!-- /timeline-body -->
-                                    </div> <!-- /timeline-content -->
-                                </div><!-- /timeline-panel -->
-                            </li>
-
-                            <li class="timeline-inverted">
-                                <div class="posted-date">
                                     <span class="month">2023</span>
                                 </div><!-- /posted-date -->
 
@@ -461,7 +546,7 @@
                                 </div> <!-- /timeline-panel -->
                             </li>
 
-                            <li>
+                            <li class="timeline-inverted">
                                 <div class="posted-date">
                                     <span class="month">2021</span>
                                 </div><!-- /posted-date -->
@@ -480,9 +565,28 @@
                                 </div><!-- /timeline-panel -->
                             </li>
 
+                            <li>
+                                <div class="posted-date">
+                                    <span class="month">2019</span>
+                                </div><!-- /posted-date -->
+
+                                <div class="timeline-panel wow fadeInUp">
+                                    <div class="timeline-content">
+                                        <div class="timeline-heading">
+                                            <h3>Bachelor's Degree</h3>
+                                            <span>Online Laravel Course</span>
+                                        </div><!-- /timeline-heading -->
+
+                                        <div class="timeline-body">
+                                            <p>I completed an online course on Laravel full-stack development, where I learned how to use Laravel and Vue.js to create dynamic and scalable web applications. I acquired practical skills in various Laravel topics, such as routing, middleware, Eloquent ORM, database relations, authentication, authorization, and testing. I also learned how to use Vue.js and Inertia.js to build single page applications (SPAs) that communicate with Laravel APIs. I also explored how to use Tailwind CSS, a utility-first CSS framework, to style and customize my web pages. I applied my knowledge to several projects, such as a blog, a social network, a chat app, and a dashboard. Through this course, I improved my proficiency in full-stack web development and Laravel best practices.</p>
+                                        </div><!-- /timeline-body -->
+                                    </div> <!-- /timeline-content -->
+                                </div><!-- /timeline-panel -->
+                            </li>
+
                             <li class="timeline-inverted">
                               <div class="posted-date">
-                                  <span class="month">2015-2019</span>
+                                  <span class="month">2015 – 2019</span>
                               </div><!-- /posted-date -->
 
                               <div class="timeline-panel wow fadeInUp">
@@ -501,25 +605,6 @@
 
                           <li>
                               <div class="posted-date">
-                                <span class="month">2010-2014</span>
-                              </div><!-- /posted-date -->
-
-                              <div class="timeline-panel wow fadeInUp">
-                                  <div class="timeline-content">
-                                      <div class="timeline-heading">
-                                        <h3>Higher Secondary certificate</h3>
-                                          <span>Omer Almghtar. school</span>
-                                      </div><!-- /timeline-heading -->
-
-                                      <div class="timeline-body">
-                                          <p>It was a place full of vitality and activity and full of competitive spirit that ignited us with enthusiasm to work and learn.</p>
-                                      </div><!-- /timeline-body -->
-                                  </div> <!-- /timeline-content -->
-                              </div><!-- /timeline-panel -->
-                          </li>
-
-                          <li class="timeline-inverted">
-                              <div class="posted-date">
                                 <span class="month">2018</span>
                               </div><!-- /posted-date -->
 
@@ -536,6 +621,25 @@
                                   </div> <!-- /timeline-content -->
                               </div> <!-- /timeline-panel -->
                           </li>
+
+                          <li class="timeline-inverted">
+                              <div class="posted-date">
+                                <span class="month">2010 – 2014</span>
+                              </div><!-- /posted-date -->
+
+                              <div class="timeline-panel wow fadeInUp">
+                                  <div class="timeline-content">
+                                      <div class="timeline-heading">
+                                        <h3>Higher Secondary certificate</h3>
+                                          <span>Omer Almghtar. school</span>
+                                      </div><!-- /timeline-heading -->
+
+                                      <div class="timeline-body">
+                                          <p>It was a place full of vitality and activity and full of competitive spirit that ignited us with enthusiasm to work and learn.</p>
+                                      </div><!-- /timeline-body -->
+                                  </div> <!-- /timeline-content -->
+                              </div><!-- /timeline-panel -->
+                          </li>
                         </ul>
                     </div>
                 </div>
@@ -547,7 +651,7 @@
                         <h3>Experience</h3>
                     </div>
                     <div class="resume">
-                        <ul class="timeline" dir="rtl">
+                        <ul class="timeline">
                             <li>
                                 <div class="posted-date">
                                   <span class="month">03/2025 – Present</span>
@@ -562,7 +666,7 @@
                                         </div><!-- /timeline-heading -->
 
                                         <div class="timeline-body">
-                                            <p dir="ltr">Core skills applied: Flutter, MVVM, ASP.NET MVC, Spring MVC, MVC, Clean Coding, Code Refactoring, Data Analysis, UI/UX, Web Interface Design, Search Engine Optimization (SEO), and Program Management.</p>
+                                            <p>Core skills applied: Flutter, MVVM, ASP.NET MVC, Spring MVC, MVC, Clean Coding, Code Refactoring, Data Analysis, UI/UX, Web Interface Design, Search Engine Optimization (SEO), and Program Management.</p>
                                         </div><!-- /timeline-body -->
                                     </div> <!-- /timeline-content -->
                                 </div> <!-- /timeline-panel -->
@@ -581,49 +685,10 @@
                                         </div><!-- /timeline-heading -->
 
                                         <div class="timeline-body">
-                                            <p>•Managed and optimized development, integration, and deployment operations, ensuring seamless collaboration between development and IT teams. •Automated workflows, CI/CD pipelines, and cloud infrastructure to improve efficiency and reduce deployment time. •Implemented containerization (Docker/Kubernetes) and configuration management tools (Ansible, Terraform) for scalable and reliable infrastructure. •Monitored system performance, troubleshooting deployment issues, and enhancing security compliance. •Worked closely with developers to streamline code integration and ensure best DevOps practices.</p>
+                                            <p>• Managed and optimized development, integration, and deployment operations, ensuring seamless collaboration between development and IT teams. • Automated workflows, CI/CD pipelines, and cloud infrastructure to improve efficiency and reduce deployment time. • Implemented containerization (Docker/Kubernetes) and configuration management tools (Ansible, Terraform) for scalable and reliable infrastructure. • Monitored system performance, troubleshooting deployment issues, and enhancing security compliance. • Worked closely with developers to streamline code integration and ensure best DevOps practices.</p>
                                         </div><!-- /timeline-body -->
                                     </div> <!-- /timeline-content -->
                                 </div><!-- /timeline-panel -->
-                            </li>
-
-                            <li>
-                                <div class="posted-date">
-                                  <span class="month">07/2024</span>
-                                </div><!-- /posted-date -->
-
-                                <div class="timeline-panel wow fadeInUp">
-                                    <div class="timeline-content">
-                                        <div class="timeline-heading">
-                                            <h3>Laravel Developer</h3>
-                                            <span>YSYS</span>
-                                            <span class="timeline-meta">Part-time</span>
-                                        </div><!-- /timeline-heading -->
-
-                                        <div class="timeline-body">
-                                            <p dir="ltr">Part-time Laravel development role. Core skill: Programming.</p>
-                                        </div><!-- /timeline-body -->
-                                    </div> <!-- /timeline-content -->
-                                </div> <!-- /timeline-panel -->
-                            </li>
-
-                            <li class="timeline-inverted">
-                                <div class="posted-date">
-                                  <span class="month">2023 – 01/2026</span>
-                                </div><!-- /posted-date -->
-
-                                <div class="timeline-panel wow fadeInUp">
-                                    <div class="timeline-content">
-                                        <div class="timeline-heading">
-                                            <h3>Full Stack Engineer / Full-Stack Flutter Developer</h3>
-                                            <span>Shiraton, Yemen</span>
-                                        </div><!-- /timeline-heading -->
-
-                                        <div class="timeline-body">
-                                            <p>I completed an online course on Flutter front-end development, where I learned how to use Flutter and Dart to build engaging and performant user interfaces. I gained hands-on experience with various Flutter features, such as state management, navigation, animations, testing, and deployment. I also developed several projects using Flutter, such as a currency converter, a weather forecast app, a shop app, a Google search clone, and a voice assistant app. Through this course, I enhanced my skills in cross-platform app development and UI design.</p>
-                                        </div><!-- /timeline-body -->
-                                    </div> <!-- /timeline-content -->
-                                </div> <!-- /timeline-panel -->
                             </li>
 
                             <li>
@@ -639,7 +704,83 @@
                                         </div><!-- /timeline-heading -->
 
                                         <div class="timeline-body">
-                                            <p dir="ltr">I Have the ability to use the Strip Cashier and work on electronic payment methods.</p>
+                                            <p>I Have the ability to use the Strip Cashier and work on electronic payment methods.</p>
+                                        </div><!-- /timeline-body -->
+                                    </div> <!-- /timeline-content -->
+                                </div> <!-- /timeline-panel -->
+                            </li>
+
+                            <li class="timeline-inverted">
+                              <div class="posted-date">
+                                <span class="month">2021 – Present</span>
+                              </div><!-- /posted-date -->
+
+                              <div class="timeline-panel wow fadeInUp">
+                                  <div class="timeline-content">
+                                      <div class="timeline-heading">
+                                          <h3>ReactJS Front-end</h3>
+                                          <span>Sana'a, Yemen</span>
+                                      </div><!-- /timeline-heading -->
+
+                                      <div class="timeline-body">
+                                          <p>I worked as a professional systems developer and user interface designer, a beautiful place full of life that makes you feel like family.</p>
+                                      </div><!-- /timeline-body -->
+                                  </div> <!-- /timeline-content -->
+                              </div> <!-- /timeline-panel -->
+                          </li>
+
+                          <li>
+                              <div class="posted-date">
+                                <span class="month">2020 – Present</span>
+                              </div><!-- /posted-date -->
+
+                              <div class="timeline-panel wow fadeInUp">
+                                  <div class="timeline-content">
+                                      <div class="timeline-heading">
+                                          <h3>Web Developer</h3>
+                                          <span>Sana'a, Yemen</span>
+                                      </div><!-- /timeline-heading -->
+
+                                      <div class="timeline-body">
+                                          <p>I worked as a professional systems developer and user interface designer, a beautiful place full of life that makes you feel like family.</p>
+                                      </div><!-- /timeline-body -->
+                                  </div> <!-- /timeline-content -->
+                              </div> <!-- /timeline-panel -->
+                          </li>
+
+                          <li class="timeline-inverted">
+                              <div class="posted-date">
+                                <span class="month">2019 – Present</span>
+                              </div><!-- /posted-date -->
+
+                              <div class="timeline-panel wow fadeInUp">
+                                  <div class="timeline-content">
+                                      <div class="timeline-heading">
+                                          <h3>PHP Web Developer</h3>
+                                          <span>Sana'a, Yemen</span>
+                                      </div><!-- /timeline-heading -->
+
+                                      <div class="timeline-body">
+                                          <p>I am alone, and feel the charm of existence in this spot, which was created for the bliss of souls like mine. I am so happy, my dear friend.</p>
+                                      </div><!-- /timeline-body -->
+                                  </div> <!-- /timeline-content -->
+                              </div> <!-- /timeline-panel -->
+                          </li>
+
+                          <li>
+                                <div class="posted-date">
+                                  <span class="month">2023 – 01/2026</span>
+                                </div><!-- /posted-date -->
+
+                                <div class="timeline-panel wow fadeInUp">
+                                    <div class="timeline-content">
+                                        <div class="timeline-heading">
+                                            <h3>Full Stack Engineer / Full-Stack Flutter Developer</h3>
+                                            <span>Shiraton, Yemen</span>
+                                        </div><!-- /timeline-heading -->
+
+                                        <div class="timeline-body">
+                                            <p>I completed an online course on Flutter front-end development, where I learned how to use Flutter and Dart to build engaging and performant user interfaces. I gained hands-on experience with various Flutter features, such as state management, navigation, animations, testing, and deployment. I also developed several projects using Flutter, such as a currency converter, a weather forecast app, a shop app, a Google search clone, and a voice assistant app. Through this course, I enhanced my skills in cross-platform app development and UI design.</p>
                                         </div><!-- /timeline-body -->
                                     </div> <!-- /timeline-content -->
                                 </div> <!-- /timeline-panel -->
@@ -659,68 +800,31 @@
                                         </div><!-- /timeline-heading -->
 
                                         <div class="timeline-body">
-                                            <p dir="ltr">I’m a passionate and creative full-stack developer with five years of experience in web and mobile app development. I specialize in using Laravel and Vue.js for building dynamic and scalable web applications, and Flutter and Dart for creating beautiful and responsive user interfaces for multiple platforms. I have successfully completed several projects using these technologies, such as a blog, a social network, a chat app, a shop app, a Google search clone, and a voice assistant app. Skills: Android, Software Testing, Programming, Jira, Oracle Database.</p>
+                                            <p>I’m a passionate and creative full-stack developer with five years of experience in web and mobile app development. I specialize in using Laravel and Vue.js for building dynamic and scalable web applications, and Flutter and Dart for creating beautiful and responsive user interfaces for multiple platforms. I have successfully completed several projects using these technologies, such as a blog, a social network, a chat app, a shop app, a Google search clone, and a voice assistant app. Skills: Android, Software Testing, Programming, Jira, Oracle Database.</p>
                                         </div><!-- /timeline-body -->
                                     </div> <!-- /timeline-content -->
                                 </div> <!-- /timeline-panel -->
                             </li>
 
                             <li>
-                              <div class="posted-date">
-                                <span class="month">2021 – Present</span>
-                              </div><!-- /posted-date -->
+                                <div class="posted-date">
+                                  <span class="month">07/2024</span>
+                                </div><!-- /posted-date -->
 
-                              <div class="timeline-panel wow fadeInUp">
-                                  <div class="timeline-content">
-                                      <div class="timeline-heading">
-                                          <h3>ReactJS Front-end</h3>
-                                          <span>Sana'a, Yemen</span>
-                                      </div><!-- /timeline-heading -->
+                                <div class="timeline-panel wow fadeInUp">
+                                    <div class="timeline-content">
+                                        <div class="timeline-heading">
+                                            <h3>Laravel Developer</h3>
+                                            <span>YSYS</span>
+                                            <span class="timeline-meta">Part-time</span>
+                                        </div><!-- /timeline-heading -->
 
-                                      <div class="timeline-body">
-                                          <p>I worked as a professional systems developer and user interface designer, a beautiful place full of life that makes you feel like family.</p>
-                                      </div><!-- /timeline-body -->
-                                  </div> <!-- /timeline-content -->
-                              </div> <!-- /timeline-panel -->
-                          </li>
-
-                          <li class="timeline-inverted">
-                              <div class="posted-date">
-                                <span class="month">2020 – Present</span>
-                              </div><!-- /posted-date -->
-
-                              <div class="timeline-panel wow fadeInUp">
-                                  <div class="timeline-content">
-                                      <div class="timeline-heading">
-                                          <h3>Web Developer</h3>
-                                          <span>Sana'a, Yemen</span>
-                                      </div><!-- /timeline-heading -->
-
-                                      <div class="timeline-body">
-                                          <p>I worked as a professional systems developer and user interface designer, a beautiful place full of life that makes you feel like family.</p>
-                                      </div><!-- /timeline-body -->
-                                  </div> <!-- /timeline-content -->
-                              </div> <!-- /timeline-panel -->
-                          </li>
-
-                          <li>
-                              <div class="posted-date">
-                                <span class="month">2019 – Present</span>
-                              </div><!-- /posted-date -->
-
-                              <div class="timeline-panel wow fadeInUp">
-                                  <div class="timeline-content">
-                                      <div class="timeline-heading">
-                                          <h3>PHP Web Developer</h3>
-                                          <span>Sana'a, Yemen</span>
-                                      </div><!-- /timeline-heading -->
-
-                                      <div class="timeline-body">
-                                          <p>I am alone, and feel the charm of existence in this spot, which was created for the bliss of souls like mine. I am so happy, my dear friend.</p>
-                                      </div><!-- /timeline-body -->
-                                  </div> <!-- /timeline-content -->
-                              </div> <!-- /timeline-panel -->
-                          </li>
+                                        <div class="timeline-body">
+                                            <p>Part-time Laravel development role. Core skill: Programming.</p>
+                                        </div><!-- /timeline-body -->
+                                    </div> <!-- /timeline-content -->
+                                </div> <!-- /timeline-panel -->
+                            </li>
 
                           <li class="timeline-inverted">
                               <div class="posted-date">
@@ -987,6 +1091,27 @@
 
         <div class="row">
           <div id="grid">
+            <div class="portfolio-item col-xs-12 col-sm-4 col-md-3" data-groups='["all", "tools"]'>
+              <div class="portfolio-bg">
+                <div class="portfolio">
+                  <div class="tt-overlay"></div>
+                  <div class="links">
+                    <a href="https://github.com/mdalhagg/detect_unused_code" target="_blank" rel="noopener noreferrer" title="GitHub Repository"><i class="fa fa-github"></i></a>
+                    <a href="https://pub.dev/packages/detect_unused_code" target="_blank" rel="noopener noreferrer" title="pub.dev Package"><i class="fa fa-cube"></i></a>
+                  </div><!-- /.links -->
+                  <div class="portfolio-visual-card card-tool">
+                    <i class="fa fa-code"></i>
+                    <h4>detect_unused_code</h4>
+                    <p class="card-subtitle">Dart &amp; Flutter Static Analysis CLI</p>
+                    <span class="portfolio-badge">Open Source · v3.7.0</span>
+                  </div>
+                  <div class="portfolio-info info-compact">
+                    <h3>detect_unused_code (pub.dev)</h3>
+                  </div><!-- /.portfolio-info -->
+                </div><!-- /.portfolio -->
+              </div><!-- /.portfolio-bg -->
+            </div><!-- /.portfolio-item -->
+
             <div class="portfolio-item col-xs-12 col-sm-4 col-md-3" data-groups='["all", "mobile"]'>
               <div class="portfolio-bg">
                 <div class="portfolio">
@@ -1047,22 +1172,18 @@
               </div><!-- /.portfolio-bg -->
             </div><!-- /.portfolio-item -->
 
-            <div class="portfolio-item col-xs-12 col-sm-4 col-md-3" data-groups='["all", "tools"]'>
+            <div class="portfolio-item col-xs-12 col-sm-4 col-md-3" data-groups='["all", "identety", "web"]'>
               <div class="portfolio-bg">
                 <div class="portfolio">
                   <div class="tt-overlay"></div>
                   <div class="links">
-                    <a href="https://github.com/mdalhagg/detect_unused_code" target="_blank" rel="noopener noreferrer" title="GitHub Repository"><i class="fa fa-github"></i></a>
-                    <a href="https://pub.dev/packages/detect_unused_code" target="_blank" rel="noopener noreferrer" title="pub.dev Package"><i class="fa fa-cube"></i></a>
+                    <a class="image-link" href="assets/images/works/portfolio-13.png"><i class="fa fa-search-plus"></i></a>
+                    <a href="https://fimy.nl"><i class="fa fa-link"></i></a>                          
                   </div><!-- /.links -->
-                  <div class="portfolio-visual-card card-tool">
-                    <i class="fa fa-code"></i>
-                    <h4>detect_unused_code</h4>
-                    <p class="card-subtitle">Dart &amp; Flutter Static Analysis CLI</p>
-                    <span class="portfolio-badge">Open Source · v3.7.0</span>
-                  </div>
-                  <div class="portfolio-info info-compact">
-                    <h3>detect_unused_code (pub.dev)</h3>
+                  <img src="assets/images/works/portfolio-13.png" alt="International Federation of Yemeni Migrants Website"> 
+                  <div class="portfolio-info">
+                    <h3>INTERNATIONAL FEDERATION OF YEMENI MIGRANTS</h3>
+                    <p>WEBSITE</p>
                   </div><!-- /.portfolio-info -->
                 </div><!-- /.portfolio -->
               </div><!-- /.portfolio-bg -->
@@ -1076,7 +1197,7 @@
                     <a class="image-link" href="assets/images/works/portfolio-10.jpeg"><i class="fa fa-search-plus"></i></a>
                     <a href="https://play.google.com/store/apps/details?id=com.teknokeys.toBabk&pcampaignid=web_share"><i class="fa fa-link"></i></a>                          
                   </div><!-- /.links -->
-                  <img src="assets/images/works/portfolio-10.jpeg" alt="image"> 
+                  <img src="assets/images/works/portfolio-10.jpeg" alt="Tobabak Delivery App"> 
                   <div class="portfolio-info">
                     <h3>Tobabak Delivery App</h3>
                     <p>Delivery Flutter App</p>
@@ -1093,7 +1214,7 @@
                     <a class="image-link" href="assets/images/works/portfolio-11.jpeg"><i class="fa fa-search-plus"></i></a>
                     <a href="https://play.google.com/store/apps/details?id=com.teknokeys.karend&pcampaignid=web_share"><i class="fa fa-link"></i></a>                          
                   </div><!-- /.links -->
-                  <img src="assets/images/works/portfolio-11.jpeg" alt="image"> 
+                  <img src="assets/images/works/portfolio-11.jpeg" alt="Karend Mobile App"> 
                   <div class="portfolio-info">
                     <h3>Karend Mobile App</h3>
                     <p>Karend Mobile Delivery App</p>
@@ -1110,27 +1231,10 @@
                     <a class="image-link" href="assets/images/works/portfolio-12.png"><i class="fa fa-search-plus"></i></a>
                     <a href="https://play.google.com/store/apps/details?id=com.teknokeys.karend&pcampaignid=web_share"><i class="fa fa-link"></i></a>                          
                   </div><!-- /.links -->
-                  <img src="assets/images/works/portfolio-12.png" alt="image"> 
+                  <img src="assets/images/works/portfolio-12.png" alt="Karend Dashboard"> 
                   <div class="portfolio-info">
                     <h3>Karend Dashboard</h3>
                     <p>Karend Dashboard Management System</p>
-                  </div><!-- /.portfolio-info -->
-                </div><!-- /.portfolio -->
-              </div><!-- /.portfolio-bg -->
-            </div><!-- /.portfolio-item -->
-
-            <div class="portfolio-item col-xs-12 col-sm-4 col-md-3" data-groups='["all", "identety", "web"]'>
-              <div class="portfolio-bg">
-                <div class="portfolio">
-                  <div class="tt-overlay"></div>
-                  <div class="links">
-                    <a class="image-link" href="assets/images/works/portfolio-13.png"><i class="fa fa-search-plus"></i></a>
-                    <a href="https://fimy.nl"><i class="fa fa-link"></i></a>                          
-                  </div><!-- /.links -->
-                  <img src="assets/images/works/portfolio-13.png" alt="image"> 
-                  <div class="portfolio-info">
-                    <h3>INTERNATIONAL FEDERATION OF YEMENI MIGRANTS</h3>
-                    <p>WEBSITE</p>
                   </div><!-- /.portfolio-info -->
                 </div><!-- /.portfolio -->
               </div><!-- /.portfolio-bg -->
@@ -1179,6 +1283,18 @@
           <div class="row">
             <div class="col-sm-6">
               <div class="project-detail-card">
+                <h4>detect_unused_code</h4>
+                <div class="project-detail-meta">22/09/2026 – Present · v3.7.0 (Latest: 07/11/2026)</div>
+                <p>A zero-dependency Dart and Flutter static-analysis package designed to identify unused code, assets, dependencies, TODOs, and dead code. It provides command-line and programmatic usage, generates analysis reports, and supports integration into CI/CD workflows.</p>
+                <div class="project-detail-tags"><strong>Tech:</strong> Dart · Flutter · CI/CD</div>
+                <div class="project-detail-links">
+                  <a href="https://github.com/mdalhagg/detect_unused_code" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i> GitHub</a>
+                  <a href="https://pub.dev/packages/detect_unused_code" target="_blank" rel="noopener noreferrer"><i class="fa fa-cube"></i> pub.dev</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="project-detail-card">
                 <h4>Easy Wallet – Customer Application</h4>
                 <div class="project-detail-meta">27/02/2025 – Present · Active Development</div>
                 <p>A Flutter-based digital wallet application that enables customers to manage their financial transactions, including payments, wallet top-ups, money transfers, bill payments, and withdrawals. The application integrates with REST APIs and includes authentication, account verification, and device verification workflows. Ongoing maintenance and development are also part of the project.</p>
@@ -1207,18 +1323,6 @@
                 <div class="project-detail-tags"><strong>Scope:</strong> Web Administration · Dashboards · API Integrations · Authentication</div>
                 <div class="project-detail-links">
                   <span><i class="fa fa-lock"></i> Private / Confidential</span>
-                </div>
-              </div>
-            </div>
-            <div class="col-sm-6">
-              <div class="project-detail-card">
-                <h4>detect_unused_code</h4>
-                <div class="project-detail-meta">22/09/2026 – Present · v3.7.0 (Latest: 07/11/2026)</div>
-                <p>A zero-dependency Dart and Flutter static-analysis package designed to identify unused code, assets, dependencies, TODOs, and dead code. It provides command-line and programmatic usage, generates analysis reports, and supports integration into CI/CD workflows.</p>
-                <div class="project-detail-tags"><strong>Tech:</strong> Dart · Flutter · CI/CD</div>
-                <div class="project-detail-links">
-                  <a href="https://github.com/mdalhagg/detect_unused_code" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i> GitHub</a>
-                  <a href="https://pub.dev/packages/detect_unused_code" target="_blank" rel="noopener noreferrer"><i class="fa fa-cube"></i> pub.dev</a>
                 </div>
               </div>
             </div>
