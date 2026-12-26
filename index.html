@@ -311,6 +311,29 @@
         white-space: nowrap;
       }
     }
+    .hire-section .btn-cv-hire {
+      background-color: transparent;
+      border: 2px solid #fff;
+      color: #fff;
+      margin-left: 12px;
+    }
+    .hire-section .btn-cv-hire:hover,
+    .hire-section .btn-cv-hire:focus {
+      background-color: #fff;
+      color: #2c3e50;
+      border-color: #fff;
+    }
+    @media (max-width: 767px) {
+      .hire-section .btn {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+      }
+      .hire-section .btn-cv-hire {
+        margin: 12px auto 0;
+      }
+    }
   </style>
 
 </head>
@@ -486,7 +509,7 @@
 
             <div class="download-button">
               <a class="btn btn-info btn-lg" href="#contact"><i class="fa fa-paper-plane"></i>Send me message</a>
-              <!-- <a class="btn btn-primary btn-lg" href=""><i class="fa fa-download"></i>download my cv</a> -->
+              <a class="btn btn-primary btn-lg" href="assets/cv/Mohammed-Al-Hajj-CV.pdf" download="Mohammed-Al-Hajj-CV.pdf"><i class="fa fa-download"></i>Download CV</a>
             </div>
           </div>
 
@@ -1520,6 +1543,7 @@
             <div class="col-md-12">
               <h2>I'm available for full-time, contract, freelance &amp; remote opportunities</h2>
               <a href="https://www.linkedin.com/in/mohammed-al-hagg-8a49aa213/" class="btn btn-default">Get Hired</a>
+              <a href="assets/cv/Mohammed-Al-Hajj-CV.pdf" download="Mohammed-Al-Hajj-CV.pdf" class="btn btn-cv-hire"><i class="fa fa-download"></i> Download CV</a>
             </div><!-- /.col-md-12 -->
           </div><!-- /.row -->
         </div><!-- /.container -->

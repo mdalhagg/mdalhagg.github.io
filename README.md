@@ -13,6 +13,7 @@ I also focus on building mobile and web applications, backend services, and digi
 * LinkedIn: https://www.linkedin.com/in/mohammed-al-hagg-8a49aa213/
 * GitHub: https://github.com/mdalhagg (10 public repositories)
 * pub.dev (`detect_unused_code`): https://pub.dev/packages/detect_unused_code
+* Downloadable CV (PDF generated from `index.html`): [assets/cv/Mohammed-Al-Hajj-CV.pdf](assets/cv/Mohammed-Al-Hajj-CV.pdf) — regenerate anytime with `python scripts/generate_cv.py`
 
 ## Experience
 
