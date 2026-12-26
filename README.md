@@ -6,18 +6,33 @@ I have successfully completed several projects using these technologies, such as
 
 My goal is to use my expertise and creativity to deliver high-quality and innovative solutions that meet the needs and expectations of my clients.
 
+I also focus on building mobile and web applications, backend services, and digital financial products. My work spans Flutter and Dart for cross-platform applications, ASP.NET Core and .NET for backend development, and Laravel/PHP for web platforms and APIs. I have worked on digital wallet and merchant-facing applications (Easy Wallet and Easy Wallet Merchant), a confidential agent administration platform, and maintain `detect_unused_code`, an open-source Dart & Flutter tool published on pub.dev and GitHub. Open to full-time, contract, freelance, and remote opportunities.
+
+## Links
+
+* LinkedIn: https://www.linkedin.com/in/mohammed-al-hagg-8a49aa213/
+* GitHub: https://github.com/mdalhagg (10 public repositories)
+* pub.dev (`detect_unused_code`): https://pub.dev/packages/detect_unused_code
+
 ## Experience
 
-* 2023: Shiraton, Yemen - Full-Stack Flutter Developer
-* 2019: Sana'a, Yemen - Laravel Developer, Back-end Developer
+* 03/2025 - Present: Sana'a, Yemen - Full Stack Engineer, Tharawat for financial services and financial investment (Full-time, On-site)
 * 2024 - present: Sana'a, Yemen - DivOps
+* 07/2024: Laravel Developer, YSYS (Part-time)
+* 2023 - 01/2026: Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer
 * 11/2022 - present: Sana'a, Yemen - Strip Cashier
-* 2020: Web Developer, Back-end & Front-end Developer
-* 2021: Sana'a, Yemen - ReactJS Front-end
-* 2019: Sana'a, Yemen - PHP Web Developer
+* 06/2020 - 01/2026: Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)
+* 2021 - present: Sana'a, Yemen - ReactJS Front-end
+* 2020 - present: Web Developer, Back-end & Front-end Developer
+* 2019 - present: Sana'a, Yemen - PHP Web Developer
+* 2019: Sana'a, Yemen - Laravel Developer, Back-end Developer
 
 ## Projects
 
+* 22/09/2026 - Present: detect_unused_code - Dart & Flutter static-analysis package and dead code/assets remediation engine ([GitHub](https://github.com/mdalhagg/detect_unused_code) | [pub.dev](https://pub.dev/packages/detect_unused_code)) - Latest: v3.7.0 (07/11/2026)
+* 27/02/2025 - Present: Easy Wallet – Customer Application - Flutter digital wallet application ([Google Play](https://play.google.com/store/apps/details?id=com.easy_aio.client&pcampaignid=web_share))
+* 27/02/2025 - Present: Easy Wallet Merchant - Flutter merchant digital payment application ([Google Play](https://play.google.com/store/apps/details?id=com.easy_aio.merchant&pcampaignid=web_share))
+* Easy Agent Administration Platform (Confidential) - Web-based administration platform for agent operations, dashboards, API integrations, and authentication workflows
 * 04/2024 - 10/2024: Tobabak Delivery App - Delivery Flutter App
 * 01/2023 - 08/2023: Karend Mobile Application - Karend Mobile Delivery Application
 * 01/2023 - 08/2023: Karend Dashboard - Karend Dashboard Management System
@@ -25,6 +40,20 @@ My goal is to use my expertise and creativity to deliver high-quality and innova
 * 2021 - 2022: Giftak Dashboard - Laravel Dashboard System Management
 * 2021: Dropoff Dashboard - Dashboard for management delivery-Parson Dropoff Mobile Delivery Application
 * 2021: mdalhagg.github.io - portfolio
+
+## Services
+
+Available remotely or on-site (Sana'a, Yemen):
+
+* Project Management
+* Web & Website Design
+* Information Security
+* Software Testing
+* Custom Software Development
+* Application Development
+* Web Development
+* Mobile Application Development
+* Android Development
 
 ## Skills
 
@@ -47,12 +76,17 @@ My goal is to use my expertise and creativity to deliver high-quality and innova
 * HTML5 / CSS3 - Expert
 * Vue.js - Competent
 
+### Additional Technologies & Skills
+
+* **Core Backend, Mobile & DevOps:** C#, .NET, ASP.NET Core, ASP.NET MVC, Dart, Docker, CI/CD, MVVM, Spring MVC, Android, Oracle Database, Software Testing
+* **Engineering Practices & Tools:** Clean Coding, Code Refactoring, Jira, Agile Methodologies, Data Analysis, SEO
+
 ## Education
 
 * 2019 - 2019: Bachelor's Degree - Online Laravel Course
 * 2023: shiraton, Yemen - Master's Degree - Flutter ONLINE COURSE
 * 2021: ONLINE COURSE REACTJS - ONLINE COURSE REACTJS
-* 2014 - 2018: Sana'a, Yemen - DIPLOMA DEGREE CERTIFICATE - Sana'a community College
+* 2015 - 2019: Sana'a, Yemen - DIPLOMA DEGREE CERTIFICATE - Sana'a community College — Information Technology (Grade: 87%)
 * 2010 - 2014: Sana'a, Yemen - HIGHER SECONDARY CERTIFICATE - Omer Almghtar. school
 * 2018 - 2018: Sana'a, Yemen - ASFR COURSE FOR ORGANIZATION - ASFR Course For Organization
 
