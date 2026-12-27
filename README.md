@@ -6,7 +6,7 @@ I have successfully completed several projects using these technologies, such as
 
 My goal is to use my expertise and creativity to deliver high-quality and innovative solutions that meet the needs and expectations of my clients.
 
-I also focus on building mobile and web applications, backend services, and digital financial products. My work spans Flutter and Dart for cross-platform applications, ASP.NET Core and .NET for backend development, and Laravel/PHP for web platforms and APIs. I have worked on digital wallet and merchant-facing applications (Easy Wallet and Easy Wallet Merchant), a confidential agent administration platform, and maintain `detect_unused_code`, an open-source Dart & Flutter tool published on pub.dev and GitHub. Open to full-time, contract, freelance, and remote opportunities.
+I also focus on building mobile and web applications, backend services, and digital financial products, as well as integrating Large Language Models (LLMs) into applications and applying AI-assisted development workflows. My work spans Flutter and Dart for cross-platform applications, ASP.NET Core and .NET for backend development, and Laravel/PHP for web platforms and APIs. I have worked on digital wallet and merchant-facing applications (Easy Wallet and Easy Wallet Merchant), a confidential agent administration platform, and maintain `detect_unused_code`, an open-source Dart & Flutter tool published on pub.dev and GitHub (including `llms.txt` and `AGENT.md` for AI coding agents). Open to full-time, contract, freelance, and remote opportunities.
 
 ## Links
 
@@ -19,13 +19,13 @@ I also focus on building mobile and web applications, backend services, and digi
 
 * 03/2025 - Present: Sana'a, Yemen - Full Stack Engineer, Tharawat for financial services and financial investment (Full-time, On-site)
 * 2024 - present: Sana'a, Yemen - DivOps
+* 07/2024: Laravel Developer, YSYS (Part-time)
+* 2023 - 01/2026: Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer
 * 11/2022 - present: Sana'a, Yemen - Strip Cashier
 * 2021 - present: Sana'a, Yemen - ReactJS Front-end
+* 06/2020 - 01/2026: Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)
 * 2020 - present: Web Developer, Back-end & Front-end Developer
 * 2019 - present: Sana'a, Yemen - PHP Web Developer
-* 2023 - 01/2026: Shiraton, Yemen - Full Stack Engineer / Full-Stack Flutter Developer
-* 06/2020 - 01/2026: Sana'a, Yemen - Full-stack Mobile and Web Developer, TEKNOKEYS (Part-time, Hybrid)
-* 07/2024: Laravel Developer, YSYS (Part-time)
 * 2019: Sana'a, Yemen - Laravel Developer, Back-end Developer
 
 ## Projects
@@ -80,6 +80,7 @@ Available remotely or on-site (Sana'a, Yemen):
 ### Additional Technologies & Skills
 
 * **Core Backend, Mobile & DevOps:** C#, .NET, ASP.NET Core, ASP.NET MVC, Dart, Docker, CI/CD, MVVM, Spring MVC, Android, Oracle Database, Software Testing
+* **AI & LLM Engineering:** AI-Assisted Software Development, LLM API Integration, Large Language Models (LLMs), Prompt Engineering, Context Engineering, Generative AI Tools
 * **Engineering Practices & Tools:** Clean Coding, Code Refactoring, Jira, Agile Methodologies, Data Analysis, SEO
 
 ## Education
@@ -87,8 +88,8 @@ Available remotely or on-site (Sana'a, Yemen):
 * 2023: shiraton, Yemen - Master's Degree - Flutter ONLINE COURSE
 * 2021: ONLINE COURSE REACTJS - ONLINE COURSE REACTJS
 * 2019 - 2019: Bachelor's Degree - Online Laravel Course
+* 2018 - 2018: ASFR COURSE FOR ORGANIZATION - ASFR Course For Organization
 * 2015 - 2019: Sana'a, Yemen - DIPLOMA DEGREE CERTIFICATE - Sana'a community College — Information Technology (Grade: 87%)
-* 2018 - 2018: Sana'a, Yemen - ASFR COURSE FOR ORGANIZATION - ASFR Course For Organization
 * 2010 - 2014: Sana'a, Yemen - HIGHER SECONDARY CERTIFICATE - Omer Almghtar. school
 
 ## Languages
